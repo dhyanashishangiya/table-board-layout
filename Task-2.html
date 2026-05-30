@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Design</title>
+
+<style>
+
+body{
+    background-color: black;
+    margin: 0;
+    padding: 20px;
+    font-family: Arial;
+}
+ 
+.main{
+    width: 900px;
+    background-color: white;
+    margin: auto;
+    padding: 20px;
+}
+
+h1{
+    text-align: center;
+    color: pink;
+}
+
+hr{
+    margin-bottom: 10px;
+}
+
+.outer{
+    margin: auto;
+    border-collapse: collapse;
+    border: 2px solid gray;
+}
+
+.outer td{
+    width: 160px;
+    height: 160px;
+    text-align: center;
+    vertical-align: middle;
+}
+
+.corner{
+    border: 2px solid gray;
+}
+
+.centerbox{
+    border: 2px solid gray;
+}
+
+.small{
+    width: 140px;
+    height: 140px;
+    border: 1px solid gray;
+    margin: auto;
+    position: relative;
+}
+
+.green{
+    background-color: green;
+    color: white;
+    padding: 4px;
+    position: absolute;
+    font-size: 12px;
+}
+
+.red{
+    background-color: red;
+    color: white;
+    padding: 4px;
+    position: absolute;
+    font-size: 12px;
+}
+
+
+.g1{
+    top: 20px;
+    right: 20px;
+}
+
+.g2{
+    top: 55px;
+    left: 55px;
+}
+
+.g3{
+    bottom: 20px;
+    left: 20px;
+}
+
+
+
+.r1{
+    top: 20px;
+    right: 20px;
+}
+
+.r2{
+    top: 55px;
+    left: 55px;
+}
+
+.r3{
+    bottom: 20px;
+    left: 20px;
+}
+
+
+.d1{
+    top: 20px;
+    left: 20px;
+}
+
+.d2{
+    top: 55px;
+    left: 55px;
+}
+
+.d3{
+    bottom: 20px;
+    right: 20px;
+}
+</style>
+</head>
+
+<body style="background-color: white;">
+
+<div class="main">
+
+    <h1>Welcome</h1>
+
+    <hr>
+
+    <table class="outer" cellpadding="5">
+
+        
+        <tr>
+
+            <td class="corner">
+
+                <div class="small">
+                        
+                    <div class="green g1">text</div>
+                    <div class="green g2">text</div>
+                    <div class="green g3">text</div>
+
+                </div>
+
+            </td>
+
+            <td></td>
+
+            <td></td>
+
+            <td class="corner">
+
+                <div class="small">
+
+                    <div class="green g1">text</div>
+                    <div class="green g2">text</div>
+                    <div class="green g3">text</div>
+
+                </div>
+
+            </td>
+
+        </tr>
+
+       
+        <tr>
+
+            <td rowspan="2"></td>
+
+            <td class="centerbox">
+
+                <div class="small">
+
+                    <div class="red r1">text</div>
+                    <div class="red r2">text</div>
+                    <div class="red r3">text</div>
+
+                </div>
+
+            </td>
+
+            <td class="centerbox">
+
+                <div class="small">
+
+                    <div class="red d1">text</div>
+                    <div class="red d2">text</div>
+                    <div class="red d3">text</div>
+
+                </div>
+
+            </td>
+
+            <td rowspan="2"></td>
+
+        </tr>
+
+        
+        <tr>
+
+            <td class="centerbox">
+
+                <div class="small">
+
+                    <div class="red d1">text</div>
+                    <div class="red d2">text</div>
+                    <div class="red d3">text</div>
+
+                </div>
+
+            </td>
+
+            <td class="centerbox">
+
+                <div class="small">
+
+                    <div class="red r1">text</div>
+                    <div class="red r2">text</div>
+                    <div class="red r3">text</div>
+
+                </div>
+
+            </td>
+
+        </tr>
+
+       
+        <tr>
+
+            <td class="corner">
+
+                <div class="small">
+
+                    <div class="green g1">text</div>
+                    <div class="green g2">text</div>
+                    <div class="green g3">text</div>
+
+                </div>
+
+            </td>
+
+            <td></td>
+
+            <td></td>
+
+            <td class="corner">
+
+                <div class="small">
+
+                    <div class="green g1">text</div>
+                    <div class="green g2">text</div>
+                    <div class="green g3">text</div>
+
+                </div>
+
+            </td>
+
+        </tr>
+
+    </table>
+
+</div>
+
+</body>
+</html>
